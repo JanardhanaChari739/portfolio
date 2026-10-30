@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Janardhana Chari Sunkara - Electrical Engineer & Full-Stack Developer. Portfolio showcasing scalable web apps, industrial automation, IoT telemetry, and clean API design.">
+  <meta name="keywords" content="Janardhana Chari Sunkara, Full-Stack Developer, Electrical Engineer, React, Next.js, Node.js, Python, IoT, Web Development, Portfolio">
+  <meta name="author" content="Janardhana Chari Sunkara">
+  
+  <title>Janardhana Chari Sunkara | Electrical Engineer &amp; Full-Stack Developer</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            dark: {
+              950: '#070a0f',
+              900: '#0b0f17',
+              850: '#0f172a',
+              800: '#1e293b',
+              700: '#334155'
+            },
+            cyan: {
+              400: '#38bdf8',
+              500: '#06b6d4',
+              600: '#0891b2'
+            },
+            emerald: {
+              400: '#34d399',
+              500: '#10b981'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="bg-[#0b0f17] text-slate-200 antialiased selection:bg-cyan-500 selection:text-slate-950 bg-grid-pattern relative min-h-screen">
+
+  <!-- Ambient Glow Backgrounds -->
+  <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-cyan-500/10 blur-[130px] rounded-full pointer-events-none -z-10"></div>
+  <div class="fixed top-1/3 -right-40 w-96 h-96 bg-emerald-500/10 blur-[140px] rounded-full pointer-events-none -z-10"></div>
+  <div class="fixed bottom-10 -left-40 w-96 h-96 bg-cyan-600/10 blur-[140px] rounded-full pointer-events-none -z-10"></div>
+
+  <!-- Navigation Bar -->
+  <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 backdrop-blur-md bg-dark-900/80 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        
+        <!-- Logo / Brand -->
+        <a href="#hero" class="flex items-center gap-2 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-500 to-emerald-500 flex items-center justify-center font-mono font-bold text-slate-950 text-lg shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform duration-200">
+            JS
+          </div>
+          <div class="flex flex-col">
+            <span class="text-base font-bold tracking-tight text-white group-hover:text-cyan-400 transition-colors">
+              Janardhana Chari S.
+            </span>
+            <span class="text-[11px] font-mono text-slate-400 tracking-wider uppercase">
+              Engineer &amp; Developer
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+          <a href="#hero" class="nav-link px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors">Home</a>
+          <a href="#about" class="nav-link px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors">About</a>
+          <a href="#skills" class="nav-link px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors">Skills</a>
+          <a href="#experience" class="nav-link px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors">Experience</a>
+          <a href="#projects" class="nav-link px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors">Projects</a>
+          <a href="#education" class="nav-link px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors">Education</a>
+          <a href="#contact" class="nav-link px-3 py-2 text-sm text-slate-300 hover:text-white transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Action Button (Resume) -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="resume.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-cyan-400 border border-cyan-500/40 rounded-lg hover:bg-cyan-500/10 hover:border-cyan-400 transition-all duration-200 shadow-sm shadow-cyan-500/10">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+            </svg>
+            Resume
+          </a>
+          <a href="#contact" class="inline-flex items-center px-4 py-2 text-xs font-semibold uppercase tracking-wider text-slate-950 bg-gradient-to-r from-cyan-400 to-emerald-400 rounded-lg hover:opacity-90 transition-opacity shadow-md shadow-cyan-500/20">
+            Let's Talk
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <div class="flex md:hidden">
+          <button id="mobile-menu-btn" type="button" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/80 focus:outline-none" aria-label="Toggle navigation menu">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-dark-950/95 border-b border-slate-800 px-4 pt-3 pb-6 space-y-2 backdrop-blur-xl">
+      <a href="#hero" class="mobile-nav-link block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800/70 hover:text-cyan-400">Home</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800/70 hover:text-cyan-400">About</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800/70 hover:text-cyan-400">Skills</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800/70 hover:text-cyan-400">Experience</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800/70 hover:text-cyan-400">Projects</a>
+      <a href="#education" class="mobile-nav-link block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800/70 hover:text-cyan-400">Education</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:bg-slate-800/70 hover:text-cyan-400">Contact</a>
+      <div class="pt-3 border-t border-slate-800/80 flex flex-col gap-2">
+        <a href="resume.html" target="_blank" class="w-full text-center px-4 py-2.5 text-sm font-semibold uppercase tracking-wider text-cyan-400 border border-cyan-500/40 rounded-lg hover:bg-cyan-500/10">
+          View Resume (ATS Ready)
+        </a>
+        <a href="#contact" class="mobile-nav-link w-full text-center px-4 py-2.5 text-sm font-semibold uppercase tracking-wider text-slate-950 bg-gradient-to-r from-cyan-400 to-emerald-400 rounded-lg">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section id="hero" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Left Column: Copy & Actions -->
+        <div class="lg:col-span-7 space-y-6 reveal">
+          
+          <!-- Availability Pill -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/70 border border-slate-700/80 text-xs font-medium text-slate-300">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse-glow"></span>
+            <span>Available for Full-Time Roles &amp; Engineering Projects</span>
+          </div>
+
+          <!-- Main Name & Title -->
+          <div class="space-y-2">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+              Janardhana Chari <span class="text-gradient-cyan">Sunkara</span>
+            </h1>
+            <p class="text-xl sm:text-2xl font-semibold text-slate-300">
+              Electrical Engineer &amp; Full-Stack Developer
+            </p>
+          </div>
+
+          <!-- Short Bio (2-3 punchy sentences) -->
+          <p class="text-base sm:text-lg text-slate-400 leading-relaxed max-w-2xl">
+            Electrical engineer turned modern full-stack developer specializing in scalable web architectures, IoT interfaces, and resilient backend systems. Blending rigorous hardware-grade systems discipline with responsive frontend craftsmanship to build reliable, high-impact digital products. Dedicated to solving complex problems through clean code and end-to-end performance optimization.
+          </p>
+
+          <!-- Call to Action Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <!-- View Projects -->
+            <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all">
+              <span>View Projects</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </a>
+
+            <!-- Contact Me -->
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold rounded-xl bg-slate-800/80 hover:bg-slate-800 text-white border border-slate-700/80 hover:border-cyan-500/50 hover:scale-[1.02] active:scale-[0.98] transition-all">
+              <span>Contact Me</span>
+              <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+
+            <!-- Download Resume -->
+            <a href="resume.html" target="_blank" class="inline-flex items-center gap-2 px-5 py-3.5 text-sm font-semibold rounded-xl text-slate-300 hover:text-white border border-dashed border-slate-700 hover:border-slate-500 hover:bg-slate-800/40 transition-all">
+              <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <!-- Social Quick Links & Location -->
+          <div class="pt-4 flex flex-wrap items-center gap-6 text-sm text-slate-400">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-cyan-400 transition-colors">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-cyan-400 transition-colors">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <button class="copy-email-btn inline-flex items-center gap-2 hover:text-cyan-400 transition-colors focus:outline-none" title="Copy email address">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+              <span>janardhana.sunkara@example.com</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Hero Right Column: Interactive Engineering Terminal Card -->
+        <div class="lg:col-span-5 reveal">
+          <div class="glass-panel rounded-2xl overflow-hidden border border-slate-800 shadow-2xl relative group">
+            
+            <!-- Terminal Header -->
+            <div class="bg-dark-950/80 px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+              </div>
+              <span class="text-xs font-mono text-slate-400 flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                </svg>
+                engineer_profile.ts
+              </span>
+              <span class="text-[11px] font-mono text-slate-500">UTF-8</span>
+            </div>
+
+            <!-- Code snippet body -->
+            <div class="p-5 font-mono text-xs sm:text-sm text-slate-300 space-y-2 bg-[#090d14]/90 overflow-x-auto">
+              <p><span class="text-cyan-400">const</span> <span class="text-emerald-400">engineer</span>: <span class="text-amber-300">EngineerProfile</span> = {</p>
+              <p class="pl-4"><span class="text-slate-400">name:</span> <span class="text-emerald-300">"Janardhana Chari Sunkara"</span>,</p>
+              <p class="pl-4"><span class="text-slate-400">foundation:</span> <span class="text-emerald-300">"Electrical &amp; Electronics Engineering"</span>,</p>
+              <p class="pl-4"><span class="text-slate-400">focus:</span> [</p>
+              <p class="pl-8"><span class="text-emerald-300">"Full-Stack Web Architectures"</span>,</p>
+              <p class="pl-8"><span class="text-emerald-300">"IoT &amp; Real-Time Telemetry"</span>,</p>
+              <p class="pl-8"><span class="text-emerald-300">"Industrial Automation Interfaces"</span></p>
+              <p class="pl-4">],</p>
+              <p class="pl-4"><span class="text-slate-400">stack:</span> {</p>
+              <p class="pl-8"><span class="text-slate-400">frontend:</span> [<span class="text-cyan-300">"React"</span>, <span class="text-cyan-300">"Next.js"</span>, <span class="text-cyan-300">"Tailwind"</span>],</p>
+              <p class="pl-8"><span class="text-slate-400">backend:</span> [<span class="text-cyan-300">"Node.js"</span>, <span class="text-cyan-300">"Express"</span>, <span class="text-cyan-300">"Python"</span>],</p>
+              <p class="pl-8"><span class="text-slate-400">database:</span> [<span class="text-cyan-300">"MongoDB"</span>, <span class="text-cyan-300">"SQLite"</span>, <span class="text-cyan-300">"PostgreSQL"</span>]</p>
+              <p class="pl-4">},</p>
+              <p class="pl-4"><span class="text-slate-400">missionCriticalMindset:</span> <span class="text-amber-400">true</span>,</p>
+              <p class="pl-4"><span class="text-slate-400">status:</span> <span class="text-emerald-400">"Ready to Build High-Impact Systems"</span></p>
+              <p>};</p>
+            </div>
+
+            <!-- Terminal Stats Footer -->
+            <div class="bg-dark-950/90 px-4 py-3 border-t border-slate-800/80 grid grid-cols-3 gap-2 text-center">
+              <div>
+                <span class="block text-base font-bold text-cyan-400 font-mono">100%</span>
+                <span class="text-[10px] text-slate-400 uppercase tracking-wider">Commitment</span>
+              </div>
+              <div class="border-x border-slate-800">
+                <span class="block text-base font-bold text-emerald-400 font-mono">&lt; 100ms</span>
+                <span class="text-[10px] text-slate-400 uppercase tracking-wider">Fast Response</span>
+              </div>
+              <div>
+                <span class="block text-base font-bold text-amber-400 font-mono">99.9%</span>
+                <span class="text-[10px] text-slate-400 uppercase tracking-wider">Reliability</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Me Section -->
+  <section id="about" class="py-20 border-t border-slate-800/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl mb-14 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-xs font-mono font-semibold text-cyan-400 uppercase tracking-widest mb-3">
+          01 // About Me
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Engineering Across The Full Spectrum: <br class="hidden sm:inline" />
+          <span class="text-gradient-cyan">From Silicon to Scalable Cloud</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- About Narrative -->
+        <div class="lg:col-span-7 space-y-5 text-slate-300 text-base leading-relaxed reveal">
+          <p>
+            My engineering journey began with an innate curiosity about how machines and electrical signals interact with the world. Majoring in <strong class="text-white font-semibold">Electrical &amp; Electronics Engineering</strong> provided me with a rigorous foundation in control systems, circuit logic, microcontrollers, and hardware constraints.
+          </p>
+          <p>
+            As I worked with automation systems and sensor feeds, I recognized the immense power of connecting real-world hardware to modern, intuitive web platforms. This ignited my technical transition into <strong class="text-white font-semibold">Full-Stack Web Development</strong>. Today, I architect and build robust web applications that handle everything from complex backend business logic to sleek, lightning-fast user interfaces.
+          </p>
+          <p>
+            <strong class="text-cyan-400 font-semibold">My Engineering Philosophy:</strong> Software should run with the same uncompromised reliability as mission-critical hardware. I prioritize clean code architecture, type safety, modular API design, and intuitive UX—ensuring products not only look great, but endure scale effortlessly.
+          </p>
+
+          <!-- Quick Metrics Banner -->
+          <div class="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <div class="glass-panel p-4 rounded-xl border border-slate-800">
+              <span class="block text-2xl font-bold font-mono text-cyan-400">B.Tech</span>
+              <span class="text-xs text-slate-400">Electrical Engineering Foundation</span>
+            </div>
+            <div class="glass-panel p-4 rounded-xl border border-slate-800">
+              <span class="block text-2xl font-bold font-mono text-emerald-400">Full-Stack</span>
+              <span class="text-xs text-slate-400">React, Node.js &amp; Python APIs</span>
+            </div>
+            <div class="glass-panel p-4 rounded-xl border border-slate-800 col-span-2 sm:col-span-1">
+              <span class="block text-2xl font-bold font-mono text-amber-400">IoT &amp; Web</span>
+              <span class="text-xs text-slate-400">Telemetry &amp; Live Dashboards</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Core Strengths / Highlights (4 concise cards) -->
+        <div class="lg:col-span-5 space-y-4 reveal">
+          <h3 class="text-sm font-mono uppercase tracking-wider text-slate-400 mb-2">Core Strengths &amp; Highlights</h3>
+
+          <!-- Highlight 1 -->
+          <div class="glass-panel p-4 sm:p-5 rounded-xl border border-slate-800 hover:border-cyan-500/40 transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0 text-cyan-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-white">Full-Stack Architecture</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                  Proficient in designing decoupled, scalable web applications with React, Next.js, Node.js, and structured relational/NoSQL databases.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Highlight 2 -->
+          <div class="glass-panel p-4 sm:p-5 rounded-xl border border-slate-800 hover:border-emerald-500/40 transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0 text-emerald-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-white">Industrial Automation &amp; IoT</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                  Deep understanding of physical systems, sensors, control loops, microcontrollers, and live telemetry streaming via WebSockets.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Highlight 3 -->
+          <div class="glass-panel p-4 sm:p-5 rounded-xl border border-slate-800 hover:border-cyan-500/40 transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0 text-cyan-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-white">Clean Code &amp; API Design</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                  Commitment to maintainable, self-documenting code, secure JWT authentication patterns, and predictable RESTful standards.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Highlight 4 -->
+          <div class="glass-panel p-4 sm:p-5 rounded-xl border border-slate-800 hover:border-emerald-500/40 transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0 text-emerald-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-white">Responsive UI &amp; Performance</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                  Crafting pixel-perfect, accessible, mobile-first interfaces with Tailwind CSS and sub-second rendering speeds.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Technical Skills Section -->
+  <section id="skills" class="py-20 border-t border-slate-800/60 bg-dark-950/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-xs font-mono font-semibold text-cyan-400 uppercase tracking-widest mb-3">
+          02 // Technical Skills
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Categorized Engineering Toolkit
+        </h2>
+        <p class="text-slate-400 text-base mt-3">
+          Modern web technologies paired with electrical systems expertise, selected for resilience, speed, and real-world execution.
+        </p>
+      </div>
+
+      <!-- Skills Grid (4 Categories) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Category 1: Frontend -->
+        <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-cyan-500/30 transition-all duration-300 reveal">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 font-mono text-lg font-bold">
+              &lt;/&gt;
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Frontend Engineering</h3>
+              <p class="text-xs text-slate-400">Interactive, performant, mobile-first web interfaces</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>React.js
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Next.js
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>JavaScript (ES6+)
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>HTML5 &amp; CSS3
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-emerald-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Tailwind CSS
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Bootstrap
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>TypeScript
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>State Management
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Chart.js / Data Viz
+            </span>
+          </div>
+        </div>
+
+        <!-- Category 2: Backend & Databases -->
+        <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-emerald-500/30 transition-all duration-300 reveal">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-mono text-lg font-bold">
+              {;}
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Backend &amp; Databases</h3>
+              <p class="text-xs text-slate-400">Scalable server systems, secure auth &amp; data stores</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-emerald-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Node.js
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-emerald-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Express.js
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>REST APIs
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-amber-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>JWT Auth
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>SQLite
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-emerald-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>MongoDB
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>PostgreSQL
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>WebSockets
+            </span>
+          </div>
+        </div>
+
+        <!-- Category 3: Core Programming & Hardware/Tools -->
+        <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-amber-500/30 transition-all duration-300 reveal">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 font-mono text-lg font-bold">
+              #_
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Programming &amp; Hardware Tools</h3>
+              <p class="text-xs text-slate-400">Languages, firmware, version control &amp; environments</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-amber-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Python
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-amber-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Embedded C
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Git &amp; GitHub
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>VS Code
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Linux / Bash
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-emerald-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Raspberry Pi
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Arduino
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Postman
+            </span>
+          </div>
+        </div>
+
+        <!-- Category 4: Core Competencies -->
+        <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-cyan-500/30 transition-all duration-300 reveal">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 font-mono text-lg font-bold">
+              ⚡
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Core Competencies</h3>
+              <p class="text-xs text-slate-400">Cross-disciplinary strengths &amp; systems engineering</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Industrial Automation
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-emerald-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Systems Engineering
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Responsive UI Design
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-amber-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Hardware-Software Interfacing
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-cyan-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Telemetry Dashboards
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-700/80 text-xs font-mono text-slate-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>Agile Collaboration
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. Work Experience / Professional Background -->
+  <section id="experience" class="py-20 border-t border-slate-800/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-xs font-mono font-semibold text-cyan-400 uppercase tracking-widest mb-3">
+          03 // Experience
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Professional Background &amp; Engineering Impact
+        </h2>
+        <p class="text-slate-400 text-base mt-2">
+          Track record of shipping reliable software, maintaining industrial control systems, and optimizing engineering processes.
+        </p>
+      </div>
+
+      <!-- Experience Timeline -->
+      <div class="relative border-l-2 border-slate-800 ml-4 sm:ml-8 space-y-12">
+        
+        <!-- Experience Item 1 -->
+        <div class="relative pl-6 sm:pl-10 reveal">
+          <!-- Timeline Pin -->
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cyan-400 ring-4 ring-dark-900 shadow-md shadow-cyan-500/50"></div>
+          
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/40 transition-all duration-300">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-xl font-bold text-white">Systems &amp; Full-Stack Engineer</h3>
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
+                2023 – Present
+              </span>
+            </div>
+            
+            <p class="text-sm font-semibold text-slate-300 mb-4 flex items-center gap-2">
+              <span class="text-cyan-400">Industrial Automation &amp; Digital Web Systems</span>
+              <span class="text-slate-500">•</span>
+              <span class="text-slate-400 font-normal">Full-Time</span>
+            </p>
+
+            <p class="text-sm text-slate-300 mb-4 leading-relaxed">
+              Spearheaded the development of internal IoT monitoring consoles and full-stack operational tools, translating complex electrical hardware signals into actionable web dashboard metrics for engineering teams.
+            </p>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-400">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>Architected resilient RESTful API endpoints handling sensor logs, diagnostic events, and user authentication with 99.9% uptime.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>Built responsive real-time telemetry dashboards using React.js and WebSockets, cutting anomalous equipment detection time from 30 minutes to under 5 seconds.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>Optimized frontend rendering bottlenecks and bundle delivery, yielding a 42% decrease in first-contentful paint latency.</span>
+              </li>
+            </ul>
+
+            <div class="mt-5 pt-4 border-t border-slate-800/70 flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">React.js</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">Node.js</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">WebSockets</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">Tailwind CSS</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 2 -->
+        <div class="relative pl-6 sm:pl-10 reveal">
+          <!-- Timeline Pin -->
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 ring-4 ring-dark-900 shadow-md shadow-emerald-500/50"></div>
+          
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-emerald-500/40 transition-all duration-300">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-xl font-bold text-white">Associate Electrical Engineer</h3>
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
+                2021 – 2023
+              </span>
+            </div>
+            
+            <p class="text-sm font-semibold text-slate-300 mb-4 flex items-center gap-2">
+              <span class="text-emerald-400">Power Systems &amp; Industrial Controls</span>
+              <span class="text-slate-500">•</span>
+              <span class="text-slate-400 font-normal">Full-Time</span>
+            </p>
+
+            <p class="text-sm text-slate-300 mb-4 leading-relaxed">
+              Maintained industrial PLC controllers, electrical panel distribution, and automated equipment sensors. Transitioned manual engineering log procedures into automated digital workflows.
+            </p>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-400">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>Automated diagnostic report generation with Python, parsing serial bus data and saving 15+ manual documentation hours every week.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>Diagnosed, calibrated, and maintained electrical hardware modules, sensor buses, and SCADA monitoring feeds with zero safety incidents.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>Developed a lightweight web-based asset tracker enabling maintenance staff to log machine statuses via tablets in real time.</span>
+              </li>
+            </ul>
+
+            <div class="mt-5 pt-4 border-t border-slate-800/70 flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">Python</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">Industrial Automation</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">PLC &amp; SCADA</span>
+              <span class="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60">HTML5/JS</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. Featured Projects Section -->
+  <section id="projects" class="py-20 border-t border-slate-800/60 bg-dark-950/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header & Filter Controls -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-xs font-mono font-semibold text-cyan-400 uppercase tracking-widest mb-3">
+            04 // Featured Projects
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Engineered Software &amp; Solutions
+          </h2>
+          <p class="text-slate-400 text-base mt-2">
+            Selected projects demonstrating full-stack architecture, industrial data streaming, and modern responsive UI design.
+          </p>
+        </div>
+
+        <!-- Filter buttons -->
+        <div class="flex flex-wrap gap-2 text-xs font-mono">
+          <button data-filter="all" class="filter-btn px-3.5 py-2 rounded-lg bg-cyan-500/20 text-cyan-400 border border-cyan-500/40 font-semibold transition-all">
+            All (4)
+          </button>
+          <button data-filter="fullstack" class="filter-btn px-3.5 py-2 rounded-lg bg-slate-800/60 text-slate-400 border border-slate-700/60 hover:text-white transition-all">
+            Full-Stack
+          </button>
+          <button data-filter="iot" class="filter-btn px-3.5 py-2 rounded-lg bg-slate-800/60 text-slate-400 border border-slate-700/60 hover:text-white transition-all">
+            IoT &amp; Hardware
+          </button>
+          <button data-filter="tools" class="filter-btn px-3.5 py-2 rounded-lg bg-slate-800/60 text-slate-400 border border-slate-700/60 hover:text-white transition-all">
+            Developer Tools
+          </button>
+        </div>
+      </div>
+
+      <!-- Projects Grid (4 Modern Cards) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Project 1: VoltTrack -->
+        <div class="project-card glass-panel rounded-2xl border border-slate-800/80 hover:border-cyan-500/40 p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 reveal" data-category="fullstack iot">
+          <div>
+            <!-- Card Header & Badge -->
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-cyan-500/10 border border-cyan-500/30 text-[11px] font-mono text-cyan-400 uppercase tracking-wider">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                IoT &amp; Telemetry
+              </span>
+              <span class="text-xs font-mono text-slate-500">Project 01</span>
+            </div>
+
+            <!-- Title -->
+            <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors">
+              VoltTrack - Real-Time Industrial Telemetry Dashboard
+            </h3>
+
+            <!-- 2-line Description -->
+            <p class="text-sm text-slate-300 mt-2.5 leading-relaxed line-clamp-2">
+              Modern industrial IoT platform monitoring electrical telemetry, voltage fluctuations, and live power metrics with sub-100ms WebSocket streaming.
+            </p>
+
+            <!-- Tech Stack Tags -->
+            <div class="flex flex-wrap gap-2 my-4">
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-cyan-300 border border-slate-700">React.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Node.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-emerald-300 border border-slate-700">WebSockets</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Chart.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Tailwind CSS</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">SQLite</span>
+            </div>
+
+            <!-- Key Features -->
+            <div class="border-t border-slate-800/80 pt-4 mb-6">
+              <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Key Engineering Features:</h4>
+              <ul class="space-y-1.5 text-xs text-slate-300">
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+                  <span>Instant surge and voltage anomaly detection with audio-visual alerts.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+                  <span>Interactive timeseries waveform graphing with zoom and frequency filters.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+                  <span>Automated PDF and CSV export for industrial compliance audits.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card Actions / Links -->
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-800/80">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+              <span>Live Demo</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub Repo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: NexusFlow -->
+        <div class="project-card glass-panel rounded-2xl border border-slate-800/80 hover:border-emerald-500/40 p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 reveal" data-category="fullstack">
+          <div>
+            <!-- Card Header & Badge -->
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-mono text-emerald-400 uppercase tracking-wider">
+                Full-Stack App
+              </span>
+              <span class="text-xs font-mono text-slate-500">Project 02</span>
+            </div>
+
+            <!-- Title -->
+            <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors">
+              NexusFlow - Full-Stack Developer Workflow &amp; Project Hub
+            </h3>
+
+            <!-- 2-line Description -->
+            <p class="text-sm text-slate-300 mt-2.5 leading-relaxed line-clamp-2">
+              Production-ready task orchestration and team collaboration platform tailored for sprint management, secure user roles, and live activity streams.
+            </p>
+
+            <!-- Tech Stack Tags -->
+            <div class="flex flex-wrap gap-2 my-4">
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-emerald-300 border border-slate-700">Next.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Express.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">MongoDB</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-amber-300 border border-slate-700">JWT Auth</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Tailwind CSS</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-cyan-300 border border-slate-700">REST APIs</span>
+            </div>
+
+            <!-- Key Features -->
+            <div class="border-t border-slate-800/80 pt-4 mb-6">
+              <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Key Engineering Features:</h4>
+              <ul class="space-y-1.5 text-xs text-slate-300">
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+                  <span>Granular Role-Based Access Control (Admin, Lead, Developer).</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+                  <span>Interactive drag-and-drop Kanban sprint board with optimistic UI updates.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+                  <span>Comprehensive audit trail logging and JWT token refresh pipeline.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card Actions / Links -->
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-800/80">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+              <span>Live Demo</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub Repo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3: GridPulse -->
+        <div class="project-card glass-panel rounded-2xl border border-slate-800/80 hover:border-cyan-500/40 p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 reveal" data-category="fullstack iot">
+          <div>
+            <!-- Card Header & Badge -->
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-amber-500/10 border border-amber-500/30 text-[11px] font-mono text-amber-400 uppercase tracking-wider">
+                Energy Analytics &amp; Python
+              </span>
+              <span class="text-xs font-mono text-slate-500">Project 03</span>
+            </div>
+
+            <!-- Title -->
+            <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition-colors">
+              GridPulse - Smart Energy Analytics &amp; Prediction Engine
+            </h3>
+
+            <!-- 2-line Description -->
+            <p class="text-sm text-slate-300 mt-2.5 leading-relaxed line-clamp-2">
+              Microgrid analytical engine visualizing power distribution, load forecasting, and renewable integration with predictive algorithms.
+            </p>
+
+            <!-- Tech Stack Tags -->
+            <div class="flex flex-wrap gap-2 my-4">
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-amber-300 border border-slate-700">Python</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-cyan-300 border border-slate-700">FastAPI</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">React.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Tailwind CSS</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Pandas</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Chart.js</span>
+            </div>
+
+            <!-- Key Features -->
+            <div class="border-t border-slate-800/80 pt-4 mb-6">
+              <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Key Engineering Features:</h4>
+              <ul class="space-y-1.5 text-xs text-slate-300">
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0"></span>
+                  <span>Peak-load predictive analysis model factoring weather and historical draw.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0"></span>
+                  <span>Dynamic solar / grid mix optimization with carbon footprint metrics.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0"></span>
+                  <span>High-speed asynchronous Python FastAPI backend with sub-50ms data queries.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card Actions / Links -->
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-800/80">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+              <span>Live Demo</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub Repo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 4: DevCraft CLI & Sandbox -->
+        <div class="project-card glass-panel rounded-2xl border border-slate-800/80 hover:border-cyan-500/40 p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 reveal" data-category="tools">
+          <div>
+            <!-- Card Header & Badge -->
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-cyan-500/10 border border-cyan-500/30 text-[11px] font-mono text-cyan-400 uppercase tracking-wider">
+                Developer Productivity
+              </span>
+              <span class="text-xs font-mono text-slate-500">Project 04</span>
+            </div>
+
+            <!-- Title -->
+            <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors">
+              DevCraft CLI &amp; Component Sandbox
+            </h3>
+
+            <!-- 2-line Description -->
+            <p class="text-sm text-slate-300 mt-2.5 leading-relaxed line-clamp-2">
+              Lightweight developer sandbox and mocking engine for prototyping responsive Tailwind components and generating mock RESTful APIs on the fly.
+            </p>
+
+            <!-- Tech Stack Tags -->
+            <div class="flex flex-wrap gap-2 my-4">
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-cyan-300 border border-slate-700">JavaScript (ES6+)</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Node.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-emerald-300 border border-slate-700">Tailwind CSS</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">Express.js</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] font-mono text-slate-300 border border-slate-700">SQLite</span>
+            </div>
+
+            <!-- Key Features -->
+            <div class="border-t border-slate-800/80 pt-4 mb-6">
+              <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Key Engineering Features:</h4>
+              <ul class="space-y-1.5 text-xs text-slate-300">
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+                  <span>Interactive responsive device frame preview with custom viewport toggles.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+                  <span>Instant schema-to-REST mock endpoint generator with persistent SQLite state.</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+                  <span>Zero-config bundle exporter with single-click production minification.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card Actions / Links -->
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-800/80">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+              <span>Live Demo</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub Repo</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. Education & Certifications Section -->
+  <section id="education" class="py-20 border-t border-slate-800/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl mb-14 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-xs font-mono font-semibold text-cyan-400 uppercase tracking-widest mb-3">
+          05 // Qualifications
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Education &amp; Professional Certifications
+        </h2>
+        <p class="text-slate-400 text-base mt-2">
+          Formal engineering grounding reinforced by continuous specialization in modern software design.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Degree Card (Left 6 cols) -->
+        <div class="lg:col-span-6 reveal">
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/40 h-full flex flex-col justify-between transition-all">
+            <div>
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                    <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Undergraduate Degree</span>
+                  <h3 class="text-lg sm:text-xl font-bold text-white">
+                    Bachelor of Technology (B.Tech)
+                  </h3>
+                </div>
+              </div>
+
+              <div class="space-y-2 mt-4 text-sm text-slate-300">
+                <p class="font-semibold text-slate-200">
+                  Electrical &amp; Electronics Engineering
+                </p>
+                <p class="text-xs text-slate-400">
+                  Affiliated University / College • Graduated 2021
+                </p>
+                <p class="text-xs text-slate-400 leading-relaxed pt-2">
+                  Comprehensive grounding in control systems, circuit design, power systems, digital electronics, microprocessors, and algorithm fundamentals.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono text-slate-400">
+              <span>Status: Completed</span>
+              <span class="text-emerald-400 font-semibold">First Class with Distinction</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications List (Right 6 cols) -->
+        <div class="lg:col-span-6 space-y-4 reveal">
+          
+          <!-- Certification 1 -->
+          <div class="glass-panel p-5 rounded-xl border border-slate-800 hover:border-cyan-500/40 transition-all">
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                </svg>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h4 class="text-sm font-bold text-white">Full-Stack Web Development Specialization</h4>
+                  <span class="text-[11px] font-mono text-cyan-400">Verified</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-0.5">
+                  Advanced React, Node.js, Express, MongoDB, State Architecture &amp; RESTful System Design.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certification 2 -->
+          <div class="glass-panel p-5 rounded-xl border border-slate-800 hover:border-cyan-500/40 transition-all">
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                </svg>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h4 class="text-sm font-bold text-white">Python Programming &amp; Embedded Systems</h4>
+                  <span class="text-[11px] font-mono text-cyan-400">Verified</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-0.5">
+                  Microcontroller programming, sensor data acquisition, serial telemetry, and automation scripting.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certification 3 -->
+          <div class="glass-panel p-5 rounded-xl border border-slate-800 hover:border-cyan-500/40 transition-all">
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
+                </svg>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h4 class="text-sm font-bold text-white">Responsive Web Architecture &amp; Tailwind CSS</h4>
+                  <span class="text-[11px] font-mono text-cyan-400">Verified</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-0.5">
+                  Mobile-first UI layouts, WCAG accessibility standards, semantic HTML5, and CSS performance tuning.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 7. Contact Section -->
+  <section id="contact" class="py-20 border-t border-slate-800/60 bg-dark-950/60 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-xs font-mono font-semibold text-cyan-400 uppercase tracking-widest mb-3">
+          06 // Contact Me
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Let's Build Something Exceptional
+        </h2>
+        <p class="text-slate-400 text-base mt-2">
+          Whether you're looking for a full-stack engineer, an IoT telemetry specialist, or a versatile technical contributor, my inbox is open.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Contact Info Left (5 Cols) -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          
+          <div class="glass-panel p-6 sm:p-7 rounded-2xl border border-slate-800 space-y-6">
+            <h3 class="text-lg font-bold text-white">Get in Touch Directly</h3>
+            
+            <!-- Direct Email -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                </svg>
+              </div>
+              <div class="flex-1 min-w-0">
+                <span class="text-xs font-mono text-slate-400 uppercase tracking-wider block">Direct Email</span>
+                <span class="text-sm font-semibold text-white truncate block">janardhana.sunkara@example.com</span>
+                <button type="button" class="copy-email-btn inline-flex items-center gap-1.5 text-xs text-cyan-400 hover:text-cyan-300 font-medium mt-1 transition-colors">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path>
+                  </svg>
+                  <span>Click to copy email address</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- GitHub Profile -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-300 shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="text-xs font-mono text-slate-400 uppercase tracking-wider block">GitHub Repository &amp; Code</span>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-cyan-400 hover:underline">
+                  github.com/janardhana-sunkara
+                </a>
+                <p class="text-xs text-slate-400 mt-0.5">Explore open-source repos, scripts, and architectures.</p>
+              </div>
+            </div>
+
+            <!-- LinkedIn Profile -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="text-xs font-mono text-slate-400 uppercase tracking-wider block">Professional Network</span>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-cyan-400 hover:underline">
+                  linkedin.com/in/janardhana-sunkara
+                </a>
+                <p class="text-xs text-slate-400 mt-0.5">Connect for career opportunities &amp; collaboration.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Recruiter Callout Card -->
+          <div class="glass-panel p-5 rounded-2xl border border-emerald-500/20 bg-emerald-950/20">
+            <div class="flex items-center gap-3">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <h4 class="text-xs font-mono uppercase tracking-wider text-emerald-400 font-bold">Fast-Track For Recruiters</h4>
+            </div>
+            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+              Looking for a quick resume preview or printable ATS copy? You can view or save my resume in one click.
+            </p>
+            <div class="mt-3">
+              <a href="resume.html" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-2 rounded-lg transition-colors">
+                <span>View ATS-Optimized Resume</span>
+                <svg class="w-3.5 h-3.5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact Form Right (7 Cols) -->
+        <div class="lg:col-span-7 reveal">
+          <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-800">
+            <h3 class="text-lg font-bold text-white mb-2">Send a Direct Message</h3>
+            <p class="text-xs text-slate-400 mb-6">
+              Have an opening, a freelance project, or an engineering question? Leave a note and I'll respond promptly.
+            </p>
+
+            <form id="contact-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Name -->
+                <div>
+                  <label for="contact-name" class="block text-xs font-mono font-medium text-slate-300 mb-1.5">
+                    Your Name <span class="text-cyan-400">*</span>
+                  </label>
+                  <input type="text" id="contact-name" required placeholder="John Doe" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all">
+                </div>
+
+                <!-- Email -->
+                <div>
+                  <label for="contact-email" class="block text-xs font-mono font-medium text-slate-300 mb-1.5">
+                    Your Email <span class="text-cyan-400">*</span>
+                  </label>
+                  <input type="email" id="contact-email" required placeholder="john@example.com" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all">
+                </div>
+              </div>
+
+              <!-- Subject -->
+              <div>
+                <label for="contact-subject" class="block text-xs font-mono font-medium text-slate-300 mb-1.5">
+                  Subject / Topic
+                </label>
+                <input type="text" id="contact-subject" placeholder="Role Opportunity / Project Discussion" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all">
+              </div>
+
+              <!-- Message -->
+              <div>
+                <label for="contact-message" class="block text-xs font-mono font-medium text-slate-300 mb-1.5">
+                  Your Message <span class="text-cyan-400">*</span>
+                </label>
+                <textarea id="contact-message" required rows="4" placeholder="Hello Janardhana, I came across your portfolio and wanted to discuss..." class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all"></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="pt-2">
+                <button type="submit" id="contact-submit-btn" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/20 hover:shadow-cyan-500/35 hover:opacity-95 transition-all">
+                  <span id="btn-text">Send Message</span>
+                  <svg id="btn-spinner" class="w-4 h-4 animate-spin hidden" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 8. Footer -->
+  <footer class="border-t border-slate-800/80 bg-dark-950 py-12 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        
+        <!-- Brand & Copyright -->
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+            <span class="text-sm font-bold tracking-tight text-white">Janardhana Chari Sunkara</span>
+          </div>
+          <p class="text-xs text-slate-400 mt-1">
+            Electrical Engineer &amp; Full-Stack Developer • Designed with HTML5, Tailwind CSS &amp; Vanilla JavaScript
+          </p>
+          <p class="text-[11px] font-mono text-slate-500 mt-1">
+            &copy; <span id="current-year">2026</span> Janardhana Chari Sunkara. All rights reserved.
+          </p>
+        </div>
+
+        <!-- Quick Navigation Links -->
+        <div class="flex flex-wrap justify-center gap-4 text-xs font-medium text-slate-400">
+          <a href="#hero" class="hover:text-cyan-400 transition-colors">Home</a>
+          <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+          <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+          <a href="#experience" class="hover:text-cyan-400 transition-colors">Experience</a>
+          <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+          <a href="#education" class="hover:text-cyan-400 transition-colors">Education</a>
+          <a href="resume.html" target="_blank" class="hover:text-cyan-400 transition-colors">Resume</a>
+          <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button id="back-to-top" type="button" class="fixed bottom-6 right-6 z-40 p-3 rounded-xl bg-slate-800/90 text-cyan-400 border border-slate-700/80 shadow-2xl opacity-0 pointer-events-none translate-y-4 hover:bg-slate-700 hover:scale-105 active:scale-95 transition-all duration-300" aria-label="Back to top">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
