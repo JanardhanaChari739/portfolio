@@ -1,97 +1,98 @@
-# Janardhana Chari Sunkara - Engineering & Developer Portfolio
+# Janardhana Chari Sunkara - Full-Stack Developer Portfolio
 
-A clean, modern, high-performance single-page portfolio website tailored for **Janardhana Chari Sunkara** (Electrical Engineer & Full-Stack Developer).
+A modern, high-performance developer portfolio website for **Janardhana Chari Sunkara** (Full-Stack Developer with MERN Specialization & B.Tech in Electronics & Communication Engineering).
 
-Built with semantic **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**, featuring a dark-mode optimized aesthetic, smooth animations, interactive project cards, and an ATS-friendly resume companion.
+Built with semantic **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**, featuring a dark-mode optimized aesthetic, interactive project showcases, verified credentials, and an ATS-friendly printable resume companion.
+
+---
+
+## 👤 Profile Summary
+
+- **Name**: Janardhana Chari Sunkara
+- **Title**: Full-Stack Developer (MERN Specialization)
+- **Education**: 
+  - Industry Ready Certification in Full-Stack Development (Nxtwave, 2024 - 2025)
+  - B.Tech in Electronics & Communication Engineering (ECE) (Sri Sarathi Institute, 2019 - 2023, 6.89 CGPA)
+  - Intermediate (Teja DVR Jr College, 2017 - 2019, 9.5 CGPA)
+  - Secondary School Certificate (NRNZP High School, 2016 - 2017, 8.5 CGPA)
+- **Location**: Konakanchi, Andhra Pradesh, 521178, India
+- **Phone**: +91 7569420739
+- **Email**: sunkarajanardhanachari06@gmail.com
+- **LinkedIn**: [linkedin.com/in/sjchari7_](https://www.linkedin.com/in/sjchari7_)
 
 ---
 
 ## 🌟 Key Features
 
-- **Dark-Mode Aesthetic**: Sleek deep-slate background (`#0b0f17`), neon cyan/emerald glowing accents, and glassmorphic panels.
-- **8 Comprehensive Sections**:
-  1. **Hero Section**: Headline, punchy 3-sentence engineering bio, CTAs ("View Projects", "Contact Me", "Download Resume"), and interactive terminal card.
-  2. **About Me**: Engineering story (from electrical systems to full-stack), philosophy, and 4 core strength cards.
-  3. **Technical Skills**: Categorized badge grid (Frontend, Backend & Databases, Hardware/Programming Tools, Core Competencies).
-  4. **Work Experience**: Sleek timeline showcasing full-stack impact and industrial automation systems.
-  5. **Featured Projects**: 4 modern cards with live demo/repo links, tags, key engineering features, and dynamic category filtering.
-  6. **Education & Certifications**: B.Tech degree card + verified certifications.
-  7. **Contact Section**: One-click copy email button with toast feedback, direct links, and an interactive contact form.
-  8. **Footer**: Navigation anchors, copyright, and smooth back-to-top button.
-- **ATS-Friendly Resume**: Includes `resume.html` with a one-click "Print / Save as PDF" function designed for recruiters.
-- **Zero Heavy Build Tooling**: Loads instantly without `node_modules` or build steps—ready to host on GitHub Pages, Netlify, or Vercel.
+1. **Personalized Hero Showcase**:
+   - High-definition portrait showcase featuring Janardhana's professional photo with ambient neon glowing border.
+   - Interactive `developer_profile.json` live spec summary with status badges.
+   - 1-click email copy utility with custom toast notification.
+
+2. **Categorized Skills Toolkit**:
+   - **Frontend**: HTML5, CSS3, Bootstrap, JavaScript (ES6+), React.js, React Router.
+   - **Backend**: Python, Express.js, Node.js, RESTful APIs, JWT Authentication, Authorization.
+   - **Databases**: SQLite, SQL, Relational Modeling, Query Optimization.
+
+3. **Featured Projects (From Resume)**:
+   - **Jobby App**: React.js job search & recruitment portal with JWT authentication, local storage persistence, and protected routes.
+   - **Nxt Trendz (ECommerce Clone - Amazon & Flipkart)**: Feature-rich shopping experience with dynamic query parameter filtering, login state persistence, and product item details.
+   - **RESTful Authentication API**: Node.js, Express.js & SQLite service with encrypted password handling and JWT tokens.
+   - **Python Data Automation**: Python & SQL batch execution and analytical querying engine.
+
+4. **Education & Industry Recognition**:
+   - Complete academic timeline with CGPAs.
+   - Official **Industry Ready Certificate (IRC) with MERN Specialization** issued by Nxtwave Disruptive Technologies.
+
+5. **ATS-Ready Resume (`resume.html`)**:
+   - Clean, modern single-page resume formatted according to standard ATS parsing guidelines.
+   - Built-in `Print / Save as PDF` styling.
 
 ---
 
-## 📂 File Architecture
+## 📂 File Structure
 
 ```
 Portfolio/
-├── index.html            # Main single-page portfolio
-├── resume.html           # Clean, printable ATS-friendly resume companion
+├── index.html                  # Main single-page portfolio
+├── resume.html                 # Printable ATS-compliant resume
 ├── assets/
+│   ├── images/
+│   │   └── profile.png         # Janardhana's profile picture
 │   ├── css/
-│   │   └── styles.css    # Custom scrollbar, grid pattern, glow effects, keyframes
-│   └── js/
-│       └── main.js       # Mobile menu, nav spy, filters, copy email, contact form
-└── README.md             # Documentation and deployment instructions
+│   │   └── styles.css          # Custom scrollbars, glow effects, keyframes
+│   ├── js/
+│   │   └── main.js             # Mobile menu, filtering, toast alerts, copy email
+│   └── favicon.svg             # Branded 'JS' monogram favicon
+└── README.md                   # Portfolio documentation
 ```
 
 ---
 
-## 🚀 How to Run Locally
+## 🚀 Running Locally
 
-You do not need to install complex dependencies. You can run the portfolio in any of these ways:
+No installation of heavy build tools or package managers required. Simply:
 
-### Option 1: Direct File Open
-Double-click `index.html` in your file explorer to open it directly in any browser (Chrome, Edge, Firefox, Brave).
-
-### Option 2: Live Server (VS Code)
-If using VS Code:
-1. Install the **Live Server** extension.
-2. Right-click `index.html` and click **"Open with Live Server"**.
-
-### Option 3: Python Local Server
-Run in PowerShell / Terminal:
-```powershell
-python -m http.server 3000
-```
-Then open `http://localhost:3000` in your browser.
+1. **Direct Browser**: Double-click `index.html` to open directly in Google Chrome, Microsoft Edge, Brave, or Safari.
+2. **VS Code Live Server**: Right-click `index.html` -> "Open with Live Server".
+3. **Python HTTP Server**:
+   ```powershell
+   python -m http.server 3000
+   ```
+   Navigate to `http://localhost:3000` in your web browser.
 
 ---
 
-## ⚙️ Customization Guide
+## 🌐 Free Deployment (GitHub Pages)
 
-### 1. Update Contact Information & Links
-In `index.html` and `resume.html`:
-- Replace `janardhana.sunkara@example.com` with your actual email address.
-- Replace `https://github.com` with your GitHub profile URL (`https://github.com/your-username`).
-- Replace `https://linkedin.com` with your LinkedIn profile URL (`https://linkedin.com/in/your-username`).
-
-### 2. Connect the Contact Form to a Backend
-The contact form currently validates fields and simulates successful submission with a toast notification. To receive real emails without backend code:
-- Register at [Formspree](https://formspree.io) or [Web3Forms](https://web3forms.com).
-- Add the form endpoint:
-  ```html
-  <form id="contact-form" action="https://formspree.io/f/{your_form_id}" method="POST">
-  ```
-
----
-
-## 🌐 Free One-Click Deployment
-
-### Deploy to GitHub Pages:
-1. Create a repository on GitHub named `portfolio` or `<your-username>.github.io`.
-2. Push this folder to the repository:
+1. Create a repository on GitHub (e.g. `portfolio`).
+2. Push this folder to GitHub:
    ```bash
    git init
    git add .
-   git commit -m "Initial commit: Janardhana Chari Sunkara Portfolio"
+   git commit -m "Update portfolio with resume and profile picture"
    git branch -M main
    git remote add origin https://github.com/<your-username>/<repo-name>.git
    git push -u origin main
    ```
-3. In GitHub, go to **Settings > Pages > Branch**, select `main`, and click **Save**. Your site will be live in 1-2 minutes!
-
-### Deploy to Vercel or Netlify:
-- Drag and drop this folder onto [Netlify Drop](https://app.netlify.com/drop) or import the repository in [Vercel](https://vercel.com).
+3. In GitHub Repository **Settings > Pages > Branch**, select `main` and click **Save**. Your site will be online in 1-2 minutes!

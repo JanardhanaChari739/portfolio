@@ -162,7 +162,7 @@ function initProjectFilter() {
  */
 function initCopyEmail() {
   const copyButtons = document.querySelectorAll('.copy-email-btn');
-  const emailToCopy = "janardhana.sunkara@example.com";
+  const emailToCopy = "sunkarajanardhanachari06@gmail.com";
 
   copyButtons.forEach(btn => {
     btn.addEventListener('click', (e) => {

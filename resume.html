@@ -10,16 +10,17 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       color: #1e293b;
-      background-color: #f8fafc;
+      background-color: #f1f5f9;
     }
     @media print {
       body {
-        background-color: #ffffff;
+        background-color: #ffffff !important;
+        padding: 0 !important;
       }
       .no-print {
         display: none !important;
@@ -29,7 +30,11 @@
         border: none !important;
         max-width: 100% !important;
         margin: 0 !important;
-        padding: 0 !important;
+        padding: 0.5in !important;
+      }
+      a {
+        text-decoration: none !important;
+        color: inherit !important;
       }
     }
   </style>
@@ -37,14 +42,14 @@
 <body class="py-8 px-4 sm:px-6">
   <!-- Print & Navigation Bar (Hidden when printing) -->
   <div class="max-w-4xl mx-auto mb-6 flex flex-wrap items-center justify-between gap-4 no-print">
-    <a href="index.html" class="inline-flex items-center gap-2 text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">
+    <a href="index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-cyan-700 transition-colors">
       <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
       </svg>
       Back to Portfolio
     </a>
     <div class="flex items-center gap-3">
-      <button onclick="window.print()" class="inline-flex items-center gap-2 bg-slate-900 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow hover:bg-slate-800 transition-colors">
+      <button onclick="window.print()" class="inline-flex items-center gap-2 bg-slate-900 text-white text-sm font-semibold px-4 py-2.5 rounded-lg shadow hover:bg-slate-800 transition-colors">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
         </svg>
@@ -53,175 +58,204 @@
     </div>
   </div>
 
-  <!-- Main Resume Paper (ATS-Optimized Clean Formatting) -->
-  <main class="resume-container max-w-4xl mx-auto bg-white p-8 sm:p-12 rounded-xl shadow-md border border-slate-200">
-    <!-- Header -->
-    <header class="border-b border-slate-200 pb-6 mb-6">
-      <h1 class="text-3xl font-bold tracking-tight text-slate-900">Janardhana Chari Sunkara</h1>
-      <p class="text-lg font-semibold text-cyan-700 mt-1">Electrical Engineer &amp; Full-Stack Developer</p>
-      
-      <div class="mt-4 flex flex-wrap gap-y-2 gap-x-6 text-sm text-slate-600">
-        <span class="inline-flex items-center gap-1.5">
-          <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-          </svg>
-          janardhana.sunkara@example.com
-        </span>
-        <span class="inline-flex items-center gap-1.5">
-          <svg class="w-4 h-4 text-slate-400" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-          </svg>
-          linkedin.com/in/janardhana-sunkara
-        </span>
-        <span class="inline-flex items-center gap-1.5">
-          <svg class="w-4 h-4 text-slate-400" fill="currentColor" viewBox="0 0 24 24">
-            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-          </svg>
-          github.com/janardhana-sunkara
-        </span>
-        <span class="inline-flex items-center gap-1.5">
-          <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-          </svg>
-          India (Available for Remote / Relocation)
-        </span>
+  <!-- Main Resume Container (ATS-Optimized Clean Formatting) -->
+  <main class="resume-container max-w-4xl mx-auto bg-white p-8 sm:p-12 rounded-xl shadow-lg border border-slate-200">
+    
+    <!-- Header with Name, Contacts and Profile Thumbnail -->
+    <header class="border-b-2 border-slate-900 pb-5 mb-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="space-y-1.5 flex-1">
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
+          Janardhana Chari Sunkara
+        </h1>
+        <p class="text-base font-semibold text-cyan-800">
+          Full-Stack Developer (MERN Specialization) • B.Tech (ECE)
+        </p>
+        
+        <div class="pt-2 flex flex-wrap gap-y-1.5 gap-x-4 text-xs sm:text-sm text-slate-700">
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+            Konakanchi, Andhra Pradesh, 521178
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+            </svg>
+            <a href="tel:7569420739" class="hover:underline">7569420739</a>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+            <a href="mailto:sunkarajanardhanachari06@gmail.com" class="hover:underline text-cyan-800 font-medium">sunkarajanardhanachari06@gmail.com</a>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-slate-500 fill-current" viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+            <a href="https://www.linkedin.com/in/sjchari7_" target="_blank" rel="noopener noreferrer" class="hover:underline text-cyan-800 font-medium">linkedin.com/in/sjchari7_</a>
+          </span>
+        </div>
+      </div>
+
+      <!-- Profile Photo Thumbnail (clean professional badge) -->
+      <div class="shrink-0 hidden sm:block">
+        <div class="w-24 h-24 rounded-xl overflow-hidden ring-2 ring-slate-300 shadow-md">
+          <img src="assets/images/profile.png" alt="Janardhana Chari Sunkara" class="w-full h-full object-cover">
+        </div>
       </div>
     </header>
 
-    <!-- Professional Summary -->
-    <section class="mb-6">
-      <h2 class="text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-2">Professional Summary</h2>
-      <p class="text-sm text-slate-700 leading-relaxed">
-        Electrical Engineer &amp; Full-Stack Developer bridging hardware systems, industrial automation, and modern web software. Experienced in designing resilient web architectures, RESTful APIs, and real-time telemetry dashboards using React, Next.js, Node.js, and Python. Driven by a rigorous systems-engineering discipline to deliver reliable, accessible, and high-performance solutions for complex technical domains.
+    <!-- PROFESSIONAL SUMMARY -->
+    <section class="mb-5">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1 mb-2 font-mono">
+        Professional Summary
+      </h2>
+      <p class="text-sm text-slate-700 leading-relaxed text-justify">
+        Detail-oriented Full-stack Developer with an Industry Ready Certification in MERN specialization. Proficient in building scalable web applications using React.js, Node.js, and Python. Proven track record in developing secure, user-centric platforms like E-commerce clones and job portals.
       </p>
     </section>
 
-    <!-- Technical Skills -->
-    <section class="mb-6">
-      <h2 class="text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-3">Technical Skills</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-        <div>
-          <span class="font-semibold text-slate-900">Frontend:</span>
-          <span class="text-slate-700">React.js, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, Bootstrap, State Management</span>
+    <!-- SKILLS -->
+    <section class="mb-5">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1 mb-2.5 font-mono">
+        Skills
+      </h2>
+      <div class="space-y-1.5 text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-2">
+          <span class="sm:col-span-3 font-semibold text-slate-900">Frontend:</span>
+          <span class="sm:col-span-9 text-slate-700">HTML5, CSS, Bootstrap, JavaScript (ES6), React.js</span>
         </div>
-        <div>
-          <span class="font-semibold text-slate-900">Backend &amp; Databases:</span>
-          <span class="text-slate-700">Node.js, Express.js, RESTful APIs, JWT Authentication, SQLite, MongoDB, PostgreSQL</span>
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-2">
+          <span class="sm:col-span-3 font-semibold text-slate-900">Backend:</span>
+          <span class="sm:col-span-9 text-slate-700">Python, Express.js, Node.js</span>
         </div>
-        <div>
-          <span class="font-semibold text-slate-900">Programming &amp; Hardware:</span>
-          <span class="text-slate-700">Python, Embedded C, Git, GitHub, Linux / Bash, Raspberry Pi, Arduino, Postman</span>
-        </div>
-        <div>
-          <span class="font-semibold text-slate-900">Core Competencies:</span>
-          <span class="text-slate-700">Industrial Automation, Systems Engineering, Responsive UI Design, Telemetry Dashboards, Agile Workflows</span>
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-2">
+          <span class="sm:col-span-3 font-semibold text-slate-900">Databases:</span>
+          <span class="sm:col-span-9 text-slate-700">SQLite, SQL</span>
         </div>
       </div>
     </section>
 
-    <!-- Work Experience -->
-    <section class="mb-6">
-      <h2 class="text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-3">Work Experience</h2>
+    <!-- EDUCATION -->
+    <section class="mb-5">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1 mb-3 font-mono">
+        Education
+      </h2>
       
-      <div class="mb-5">
-        <div class="flex flex-wrap justify-between items-baseline">
-          <h3 class="text-base font-bold text-slate-900">Systems &amp; Full-Stack Engineer</h3>
-          <span class="text-xs font-semibold text-slate-500">2023 – Present</span>
-        </div>
-        <p class="text-xs font-medium text-cyan-800 mb-2">Industrial Automation &amp; Digital Solutions | Full-Time</p>
-        <ul class="list-disc list-outside ml-4 space-y-1 text-sm text-slate-700">
-          <li>Architected and delivered internal telemetry dashboards utilizing React.js, Tailwind CSS, and Node.js, bridging real-time industrial sensor feeds with responsive browser interfaces.</li>
-          <li>Engineered resilient REST APIs with JWT authentication handling 100k+ daily telemetry transactions with 99.9% uptime.</li>
-          <li>Optimized frontend bundle sizes and state hydration pipelines, reducing initial load latency by 42%.</li>
-          <li>Implemented WebSocket connections for sub-second anomalous equipment alerts, reducing unplanned hardware downtime by 28%.</li>
-        </ul>
-      </div>
-
-      <div>
-        <div class="flex flex-wrap justify-between items-baseline">
-          <h3 class="text-base font-bold text-slate-900">Associate Electrical Engineer</h3>
-          <span class="text-xs font-semibold text-slate-500">2021 – 2023</span>
-        </div>
-        <p class="text-xs font-medium text-cyan-800 mb-2">Core Engineering &amp; Power Systems | Full-Time</p>
-        <ul class="list-disc list-outside ml-4 space-y-1 text-sm text-slate-700">
-          <li>Monitored, calibrated, and maintained industrial PLC and SCADA control panels, ensuring continuous operational integrity and safety standards.</li>
-          <li>Authored Python automation scripts to parse raw system diagnostic logs, saving 15+ engineering hours per week.</li>
-          <li>Designed circuit schematics and digitalized maintenance tracking procedures into a lightweight local web dashboard.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Featured Projects -->
-    <section class="mb-6">
-      <h2 class="text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-3">Featured Projects</h2>
-      
-      <div class="space-y-4">
-        <div>
-          <div class="flex justify-between items-baseline">
-            <h3 class="text-sm font-bold text-slate-900">VoltTrack - Real-Time Industrial Telemetry &amp; IoT Dashboard</h3>
-            <span class="text-xs font-mono text-slate-500">React, Node.js, WebSockets, Tailwind</span>
+      <div class="space-y-3.5 text-sm">
+        <!-- Nxtwave -->
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-0.5">
+          <div>
+            <h3 class="font-bold text-slate-900">Nxtwave Disruptive Technologies</h3>
+            <p class="text-xs text-slate-700 font-medium">Industry Ready Certification in Full-stack Development (MERN Specialization)</p>
           </div>
-          <p class="text-xs text-slate-700 mt-1">
-            Engineered a live IoT dashboard visualizing electrical metrics, voltage surges, and sensor states with WebSockets, sub-100ms updates, and automated anomaly notifications.
-          </p>
+          <span class="text-xs font-semibold text-slate-600 font-mono sm:text-right shrink-0">Sep 2024 - Nov 2025</span>
         </div>
 
-        <div>
-          <div class="flex justify-between items-baseline">
-            <h3 class="text-sm font-bold text-slate-900">NexusFlow - Full-Stack Developer Workflow &amp; Project Hub</h3>
-            <span class="text-xs font-mono text-slate-500">Next.js, Express.js, MongoDB, JWT</span>
+        <!-- Sri Sarathi Institute -->
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-0.5">
+          <div>
+            <h3 class="font-bold text-slate-900">Sri Sarathi Institute of Engineering and technology, Nuzvid</h3>
+            <p class="text-xs text-slate-700">B Tech (Bachelor of Technology) Electronics &amp; Communication Engineering (ECE) <span class="font-semibold text-slate-900">(6.89 CGPA)</span></p>
           </div>
-          <p class="text-xs text-slate-700 mt-1">
-            Built an end-to-end task orchestration web app featuring role-based access control, drag-and-drop Kanban sprint management, and automated audit logging.
-          </p>
+          <span class="text-xs font-semibold text-slate-600 font-mono sm:text-right shrink-0">2019 - 2023</span>
         </div>
 
-        <div>
-          <div class="flex justify-between items-baseline">
-            <h3 class="text-sm font-bold text-slate-900">GridPulse - Smart Energy Analytics &amp; Prediction Engine</h3>
-            <span class="text-xs font-mono text-slate-500">Python, FastAPI, React, Chart.js</span>
+        <!-- Teja DVR Junior College -->
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-0.5">
+          <div>
+            <h3 class="font-bold text-slate-900">Teja DVR Junior college, Nandhigama</h3>
+            <p class="text-xs text-slate-700">Intermediate <span class="font-semibold text-slate-900">(9.5 CGPA)</span></p>
           </div>
-          <p class="text-xs text-slate-700 mt-1">
-            Developed a microgrid predictive analytics engine forecasting peak-load power demands and renewable energy consumption curves using Python and interactive charts.
-          </p>
+          <span class="text-xs font-semibold text-slate-600 font-mono sm:text-right shrink-0">2017 - 2019</span>
         </div>
 
-        <div>
-          <div class="flex justify-between items-baseline">
-            <h3 class="text-sm font-bold text-slate-900">DevCraft CLI &amp; Component Sandbox</h3>
-            <span class="text-xs font-mono text-slate-500">JavaScript (ES6+), Node.js, SQLite</span>
+        <!-- NRNZP High School -->
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-0.5">
+          <div>
+            <h3 class="font-bold text-slate-900">NRNZP High School, Konakanchi</h3>
+            <p class="text-xs text-slate-700">Secondary School of Certificate <span class="font-semibold text-slate-900">(8.5 CGPA)</span></p>
           </div>
-          <p class="text-xs text-slate-700 mt-1">
-            Created a lightweight developer toolkit allowing instant mock REST API generation and responsive Tailwind component inspection with zero external dependencies.
-          </p>
+          <span class="text-xs font-semibold text-slate-600 font-mono sm:text-right shrink-0">2016 - 2017</span>
         </div>
       </div>
     </section>
 
-    <!-- Education & Certifications -->
-    <section>
-      <h2 class="text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 mb-3">Education &amp; Certifications</h2>
+    <!-- PROJECTS -->
+    <section class="mb-5">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1 mb-3 font-mono">
+        Projects
+      </h2>
       
-      <div class="space-y-3 text-sm">
+      <div class="space-y-4 text-sm">
+        <!-- Project 1: Jobby App -->
         <div>
-          <div class="flex justify-between items-baseline">
-            <h3 class="font-bold text-slate-900">Bachelor of Technology (B.Tech) in Electrical &amp; Electronics Engineering</h3>
-            <span class="text-xs font-semibold text-slate-500">2017 – 2021</span>
+          <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 mb-1">
+            <h3 class="text-base font-bold text-slate-900">Jobby App</h3>
+            <span class="text-xs font-mono text-cyan-800 font-medium">React JS, REST APIs, JWT Auth, Protected Routing</span>
           </div>
-          <p class="text-xs text-slate-600">Major in Electrical Systems, Control Theory, Microcontrollers &amp; Signal Processing</p>
-        </div>
-
-        <div class="pt-1">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Certifications:</h4>
-          <ul class="list-disc list-outside ml-4 space-y-0.5 text-xs text-slate-700">
-            <li><strong>Full-Stack Web Development Specialization</strong> (MERN &amp; Modern REST Architecture)</li>
-            <li><strong>Python Programming &amp; Embedded Systems Interfacing</strong> (Hardware-Software Control)</li>
-            <li><strong>Responsive Web Architecture &amp; Modern JavaScript</strong> (Tailwind CSS, ES6+)</li>
+          
+          <ul class="list-disc list-outside ml-4 space-y-1 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li>
+              Built pages for Login, Home, Jobs, and Job item details with React components, form inputs, and event handlers.
+            </li>
+            <li>
+              Ensured secure authentication with JWT tokens and REST API calls. Persisted login state with local storage and protected routes with React Router.
+            </li>
           </ul>
+
+          <p class="text-xs text-slate-600 mt-1.5 font-medium">
+            <span class="font-bold text-slate-800">Technologies used:</span> React JS, JS, CSS, Bootstrap, Routing, REST API Calls, Local Storage, JWT Token, Authorization, Authentication
+          </p>
+        </div>
+
+        <!-- Project 2: Nxt Trendz -->
+        <div>
+          <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 mb-1">
+            <h3 class="text-base font-bold text-slate-900">Nxt Trendz (ECommerce Clone - Amazon)</h3>
+            <span class="text-xs font-mono text-cyan-800 font-medium">React JS, REST APIs, Dynamic Query Filters, Auth</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-700 italic mb-1.5">
+            Implemented Nxt Trendz application which is a clone for E-Commerce applications like Amazon, Flipkart where users can login and can see list of products with search, filters, sort by, etc..
+          </p>
+          
+          <ul class="list-disc list-outside ml-4 space-y-1 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li>
+              Implemented Different pages and routes for Login, Products, Product details using React Router components Route, Switch, Link, props, state, lists, event handlers, form inputs.
+            </li>
+            <li>
+              Authenticating and authorizing users by taking username, password and doing login POST HTTP API Call and implementing filters by sending them as query parameters to product Api calls.
+            </li>
+            <li>
+              Persisted user login state by keeping jwt token in local storage, sending it in headers of further api calls to authorize the user.
+            </li>
+          </ul>
+
+          <p class="text-xs text-slate-600 mt-1.5 font-medium">
+            <span class="font-bold text-slate-800">Technologies used:</span> React JS, JS, CSS, Bootstrap, Routing, REST API Calls, Local Storage, JWT Token, Authorization, Authentication
+          </p>
         </div>
       </div>
     </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section>
+      <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1 mb-2.5 font-mono">
+        Achievements
+      </h2>
+      
+      <div class="text-sm">
+        <h3 class="font-bold text-slate-900">Industry Ready Certificate (IRC) with MERN Specialization</h3>
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mt-1">
+          Successfully completed all modules and assessments with consistency and discipline, enhancing problem solving, coding proficiency, and application-level understanding. Completed an industry-recognized certification, demonstrating strong commitment to continuous learning and improving technical expertise.
+        </p>
+      </div>
+    </section>
+
   </main>
 </body>
 </html>
