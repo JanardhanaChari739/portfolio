@@ -8,6 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initActiveNavSpy();
   initScrollReveal();
   initProjectFilter();
+  initCertificateFilter();
+  initCertificateModal();
   initContactForm();
   initCopyEmail();
   initBackToTop();
@@ -154,6 +156,118 @@ function initProjectFilter() {
         }
       });
     });
+  });
+}
+
+/**
+ * 4b. Certificate Category Filtering
+ */
+function initCertificateFilter() {
+  const certFilterBtns = document.querySelectorAll('.cert-filter-btn');
+  const certCards = document.querySelectorAll('.cert-card');
+
+  if (certFilterBtns.length === 0 || certCards.length === 0) return;
+
+  certFilterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      certFilterBtns.forEach(b => {
+        b.classList.remove('bg-cyan-500/20', 'text-cyan-400', 'border-cyan-500/40');
+        b.classList.add('bg-slate-800/60', 'text-slate-400', 'border-slate-700/60');
+      });
+
+      btn.classList.remove('bg-slate-800/60', 'text-slate-400', 'border-slate-700/60');
+      btn.classList.add('bg-cyan-500/20', 'text-cyan-400', 'border-cyan-500/40');
+
+      const filterValue = btn.getAttribute('data-filter');
+
+      certCards.forEach(card => {
+        const categories = card.getAttribute('data-category')?.split(' ') || [];
+        
+        if (filterValue === 'all' || categories.includes(filterValue)) {
+          card.classList.remove('hidden');
+          setTimeout(() => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, 10);
+        } else {
+          card.classList.add('hidden');
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(15px)';
+        }
+      });
+    });
+  });
+}
+
+/**
+ * 4c. Certificate Image Lightbox Modal
+ */
+function initCertificateModal() {
+  const modal = document.getElementById('cert-modal');
+  const modalImg = document.getElementById('cert-modal-img');
+  const modalTitle = document.getElementById('cert-modal-title');
+  const modalIssuer = document.getElementById('cert-modal-issuer');
+  const modalDesc = document.getElementById('cert-modal-desc');
+  const modalLink = document.getElementById('cert-modal-link');
+  const modalVerify = document.getElementById('cert-modal-verify');
+  const closeBtn = document.getElementById('cert-modal-close');
+  const closeBtn2 = document.getElementById('cert-modal-close-btn');
+
+  if (!modal || !modalImg) return;
+
+  function openModal(imgSrc, title, issuer, desc, verifyUrl) {
+    modalImg.src = imgSrc;
+    modalTitle.textContent = title || 'Certificate Preview';
+    modalIssuer.textContent = issuer || 'NxtWave CCBP 4.0 Intensive';
+    modalDesc.textContent = desc || '';
+    if (modalLink) modalLink.href = imgSrc;
+    if (modalVerify) {
+      if (verifyUrl) {
+        modalVerify.href = verifyUrl;
+        modalVerify.classList.remove('hidden');
+      } else {
+        modalVerify.classList.add('hidden');
+      }
+    }
+    modal.classList.remove('hidden');
+    document.body.classList.add('overflow-hidden');
+  }
+
+  function closeModal() {
+    modal.classList.add('hidden');
+    document.body.classList.remove('overflow-hidden');
+  }
+
+  // Attach to all preview triggers (image cards and buttons)
+  document.querySelectorAll('.cert-preview-trigger, .view-cert-btn').forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const imgSrc = trigger.getAttribute('data-img');
+      const title = trigger.getAttribute('data-title');
+      const issuer = trigger.getAttribute('data-issuer');
+      const desc = trigger.getAttribute('data-desc');
+      const verifyUrl = trigger.getAttribute('data-verify');
+      if (imgSrc) {
+        openModal(imgSrc, title, issuer, desc, verifyUrl);
+      }
+    });
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (closeBtn2) closeBtn2.addEventListener('click', closeModal);
+
+  // Close when clicking outside the dialog content
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+      closeModal();
+    }
+  });
+
+  // Close with Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+      closeModal();
+    }
   });
 }
 
