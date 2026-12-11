@@ -35,15 +35,16 @@ Built with semantic **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**, fea
    - **Backend**: Python, Express.js, Node.js, RESTful APIs, JWT Authentication, Authorization.
    - **Databases**: SQLite, SQL, Relational Modeling, Query Optimization.
 
-3. **Featured Projects & Repositories (GitHub: [github.com/JanardhanaChari739](https://github.com/JanardhanaChari739))**:
-   - **Jobby App**: React.js job search & recruitment portal with JWT authentication, local storage persistence, and protected routes.
-   - **Nxt Trendz (ECommerce Clone - Amazon & Flipkart)**: Feature-rich shopping experience with dynamic query parameter filtering, login state persistence, and product item details.
-   - **RESTful Authentication API Engine**: Node.js, Express.js & SQLite service with encrypted password handling and JWT tokens.
-   - **Python Data Automation & SQL Engine**: Python & SQLite batch execution and analytical querying engine.
+3. **Featured GitHub Repositories (GitHub: [github.com/JanardhanaChari739](https://github.com/JanardhanaChari739))**:
+   All 12 public GitHub repositories are featured in the Projects section, including:
+   - **JobYatra** ([Live](https://janardhanachari739.github.io/JobYatra/)): Full-stack MERN universal job aggregator and direct hiring platform (React 18, Vite, Tailwind, Node.js, Express, MongoDB, JWT, Zod).
+   - **Social_Network_Agent** ([Live](https://janardhanachari739.github.io/Social_Network_Agent/)): Semantic AI Agent Social Network routing architecture & deterministic Linux Hardware Q&A Assistant (Python 3.11+, FastAPI, PostgreSQL/pgvector, Redis, Celery).
+   - **communityManagement** & **frontendproject**: Modular Express v5 + JWT + MongoDB/SQLite backend API services.
+   - **IPL-Dashboard**, **Movie-Database**, **JobbyApp**, **Enhancement-of-Restaurant-App**, **EnhancementOfNxtTrendzPayment**, **NXT-Trendz-Payment**, & **simpleTodos**: React.js frontend & authenticated e-commerce/media web applications.
 
 4. **Verified Certifications & Visual Credential Showcase**:
    - Master Credential: **Industry-Ready Certificate (IRC) of Specialization in Full Stack Development (MERN)** with high-resolution authentic certificate image preview (Certificate ID: `4NBITQCSC7`, Completed Nov 27, 2025, 24+ Projects, 600+ Hours of Coding, Official CCBP Verification: `https://certificates.ccbp.in/intensive/irc?id=4NBITQCSC7`).
-   - 10 Modular Course Skill Certifications with high-definition visual SVG previews, full competency details, and interactive lightbox zoom modal (React.js, Node.js, JavaScript Advanced, JavaScript Essentials, Python, SQLite, Git & GitHub, Responsive Web Design, Responsive Website Development, Static Website Development).
+   - 10 Modular Course Skill Certifications with authentic high-resolution PNG certificate images extracted from official CCBP PDFs, direct CCBP verification links, and interactive lightbox zoom modal (React.js, Node.js, Dynamic Web Application, JavaScript Essentials, Python, SQLite, Developer Foundations / Git, Responsive Web Design, Responsive Website Development, Static Website Development).
 
 5. **Education & Academic Degrees**:
    - Complete academic timeline with CGPAs (B.Tech ECE 6.89 CGPA, Intermediate 9.5 CGPA, SSC 8.5 CGPA).
